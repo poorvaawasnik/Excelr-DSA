@@ -40,4 +40,4 @@ void withdraw(double amount, long ano){
             System.out.println(b.getAmount);
         }
     
-
+    }
